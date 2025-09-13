@@ -1,0 +1,137 @@
+FLUSSO DI INTEGRAZIONE SWIFTIA + FIREBASE
+==========================================
+
+1. CREAZIONE JOB
+   ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+   │   Utente        │    │  SwiftiaService  │    │ FirebaseJobService│
+   │   (videoclipAI) │    │                  │    │                  │
+   └─────────────────┘    └──────────────────┘    └─────────────────┘
+           │                        │                        │
+           │ 1. Crea job            │                        │
+           ├───────────────────────►│                        │
+           │                        │                        │
+           │ 2. Job creato          │                        │
+           │◄───────────────────────┤                        │
+           │                        │                        │
+           │ 3. Salva in Firebase   │                        │
+           ├─────────────────────────────────────────────────►│
+           │                        │                        │
+           │                        │ 4. Job salvato         │
+           │                        │◄───────────────────────┤
+           │                        │                        │
+           │ 5. Avvia monitoraggio  │                        │
+           ├───────────────────────►│                        │
+
+2. ELABORAZIONE JOB
+   ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+   │   Utente        │    │  SwiftiaService  │    │ FirebaseJobService│
+   │   (videoclipAI) │    │                  │    │                  │
+   └─────────────────┘    └──────────────────┘    └─────────────────┘
+           │                        │                        │
+           │ 1. Controlla stato     │                        │
+           ├───────────────────────►│                        │
+           │                        │                        │
+           │ 2. Job completato      │                        │
+           │◄───────────────────────┤                        │
+           │                        │                        │
+           │ 3. Aggiorna Firebase   │                        │
+           │    con shorts          │                        │
+           ├─────────────────────────────────────────────────►│
+           │                        │                        │
+           │                        │ 4. Job aggiornato      │
+           │                        │◄───────────────────────┤
+
+3. RENDERING VIDEO
+   ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+   │   Utente        │    │  SwiftiaService  │    │ FirebaseJobService│
+   │   (videoclipAI) │    │                  │    │                  │
+   └─────────────────┘    └──────────────────┘    └─────────────────┘
+           │                        │                        │
+           │ 1. Avvia rendering     │                        │
+           ├───────────────────────►│                        │
+           │                        │                        │
+           │ 2. Render avviato      │                        │
+           │◄───────────────────────┤                        │
+           │                        │                        │
+           │ 3. Aggiorna Firebase   │                        │
+           │    con render_id       │                        │
+           ├─────────────────────────────────────────────────►│
+           │                        │                        │
+           │ 4. Monitora progresso  │                        │
+           ├───────────────────────►│                        │
+           │                        │                        │
+           │ 5. Rendering completato│                        │
+           │◄───────────────────────┤                        │
+           │                        │                        │
+           │ 6. Aggiorna Firebase   │                        │
+           │    con URL video       │                        │
+           ├─────────────────────────────────────────────────►│
+
+4. GESTIONE ERRORI
+   ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+   │   Utente        │    │  SwiftiaService  │    │ FirebaseJobService│
+   │   (videoclipAI) │    │                  │    │                  │
+   └─────────────────┘    └──────────────────┘    └─────────────────┘
+           │                        │                        │
+           │ 1. Errore rilevato     │                        │
+           │◄───────────────────────┤                        │
+           │                        │                        │
+           │ 2. Salva errore in     │                        │
+           │    Firebase            │                        │
+           ├─────────────────────────────────────────────────►│
+           │                        │                        │
+           │ 3. Mostra messaggio    │                        │
+           │    errore all'utente   │                        │
+
+STRUTTURA DATI FIREBASE
+=======================
+
+users/{uid}/videos/{jobId}/
+├── job_id: "swiftia_job_123"
+├── youtube_video_id: "dQw4w9WgXcQ"
+├── youtube_url: "https://www.youtube.com/watch?v=..."
+├── job_name: "My Video Analysis"
+├── status: "COMPLETED"
+├── created_at: 1703123456789
+├── created_date: "2023-12-21T10:30:56.789Z"
+├── updated_at: 1703123456789
+├── updated_date: "2023-12-21T10:30:56.789Z"
+├── shorts_count: 3
+├── preset: "VIRAL"
+├── service: "swiftia_ai"
+├── render_id: "render_456"
+├── render_status: "COMPLETED"
+├── render_url: "https://example.com/video.mp4"
+├── render_size: 15728640
+├── shorts/
+│   ├── 0/
+│   │   ├── id: 1
+│   │   ├── title: "Opening Hook"
+│   │   ├── start_time: 0.0
+│   │   ├── end_time: 30.0
+│   │   ├── duration: 30
+│   │   ├── description: "Hook description"
+│   │   └── transcript: "Transcript text..."
+│   └── 1/
+│       ├── id: 2
+│       ├── title: "Main Content"
+│       ├── start_time: 60.0
+│       ├── end_time: 120.0
+│       ├── duration: 60
+│       ├── description: "Main content description"
+│       └── transcript: "Main content transcript..."
+└── error/ (solo se presente)
+    ├── message: "Error message"
+    ├── code: "ERROR_CODE"
+    └── timestamp: "2023-12-21T10:30:56.789Z"
+
+STATISTICHE UTENTE
+==================
+
+users/{uid}/profile/swiftia_stats/
+├── total_jobs: 15
+├── completed_jobs: 12
+├── total_shorts: 45
+├── last_job_id: "swiftia_job_123"
+├── last_job_date: 1703123456789
+└── last_update: 1703123456789

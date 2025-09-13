@@ -1,0 +1,39 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "$uid === auth.uid",
+        ".write": "$uid === auth.uid",
+        "organization": {
+          ".read": "$uid === auth.uid",
+          ".write": "$uid === auth.uid"
+        }
+      },
+      "users": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "$orgId": {
+          ".read": "auth != null",
+          ".write": "auth != null",
+          ".indexOn": ["code"],
+          "members": {
+            ".read": "auth != null",
+            ".write": "auth != null",
+            "$memberId": {
+              ".read": "auth != null",
+              ".write": "auth != null"
+            }
+          },
+          "participants": {
+            ".read": "auth != null",
+            ".write": "auth != null",
+            "$participantId": {
+              ".read": "auth != null",
+              ".write": "auth != null"
+            }
+          }
+        }
+      }
+    }
+  }
+}

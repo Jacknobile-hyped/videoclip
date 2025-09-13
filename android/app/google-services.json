@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "77864414242",
+    "project_id": "clipia-86fb4",
+    "storage_bucket": "clipia-86fb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77864414242:android:dda9ec301f6209d153ae7b",
+        "android_client_info": {
+          "package_name": "com.clipia.online"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "77864414242-l259ge8rvor494roto884cufqqqcrcmb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.clipia.online",
+            "certificate_hash": "c1ce5b4aace92f194e793738f5c41da20c462849"
+          }
+        },
+        {
+          "client_id": "77864414242-4l52p1imipo77ftns62u6brub0ampefj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGTbXal9xijqiA82PGpdhDt6p-kfHsJW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "77864414242-4l52p1imipo77ftns62u6brub0ampefj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "77864414242-gc5k2nnhlob31tvpqtr4e8hhrefmffdr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.clipia.pro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

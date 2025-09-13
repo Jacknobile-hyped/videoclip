@@ -1,0 +1,228 @@
+{
+  "organizations": {
+    "-OZk9cqg2Hm4BtbXEYO_": {
+      "code": "Q5GS6LBU",
+      "createdAt": 1757449719213,
+      "createdBy": "cTCLzyJhwneL8YEziif322W6m7U2",
+      "description": "",
+      "members": {
+        "cTCLzyJhwneL8YEziif322W6m7U2": {
+          "joinedAt": 1757449719213,
+          "role": "admin"
+        },
+        "yAI8OkgrTDVzKKz7IaIdB0F6snG2": {
+          "joinedAt": 1757451663616,
+          "role": "member"
+        }
+      },
+      "name": "Jajox",
+      "participants": {
+        "yAI8OkgrTDVzKKz7IaIdB0F6snG2": {
+          "email": "qwerty@gmail.com",
+          "id": "yAI8OkgrTDVzKKz7IaIdB0F6snG2",
+          "joinedAt": 1757451663662,
+          "joinedDate": "2025-09-09T23:01:03.663001",
+          "name": "",
+          "profileImage": "assets/profile4.png",
+          "role": "member"
+        }
+      }
+    }
+  },
+  "users": {
+    "7wgHLBOs9zbFoqlRTSzveqEgTT82": {
+      "profile": {
+        "profileImageUrl": "assets/profile4.png",
+        "swiftia_stats": {
+          "completed_jobs": 0,
+          "last_job_date": 1757412400757,
+          "last_job_id": "cmfcdyuaj0005jl042c3r092j",
+          "last_update": 1757412400757,
+          "total_jobs": 4,
+          "total_shorts": 0
+        }
+      },
+      "videos": {
+        "cmfb2m2yc0001kv045yp970dk": {
+          "cost": 0,
+          "created_at": 1757332863214,
+          "created_date": "2025-09-08T14:00:59.462713",
+          "job_id": "cmfb2m2yc0001kv045yp970dk",
+          "job_name": "Videoclip_8_9_2025",
+          "preset": "DEFAULT",
+          "service": "swiftia_ai",
+          "shorts_count": 0,
+          "status": "FAILED",
+          "updated_at": 1757340641943,
+          "updated_date": "2025-09-08T16:10:38.120634",
+          "youtube_url": "https://youtu.be/LN_h__Dmv7M?si=t07c6fu7ggq4LehU",
+          "youtube_video_id": "LN_h__Dmv7M"
+        },
+        "cmfb3quwp0005kv04wggm96s2": {
+          "cost": 0,
+          "created_at": 1757334765876,
+          "created_date": "2025-09-08T14:32:42.122507",
+          "job_id": "cmfb3quwp0005kv04wggm96s2",
+          "job_name": "Videoclip_8_9_2026",
+          "preset": "VIRAL",
+          "service": "swiftia_ai",
+          "shorts_count": 0,
+          "status": "FAILED",
+          "updated_at": 1757340637625,
+          "updated_date": "2025-09-08T16:10:33.794082",
+          "youtube_url": "https://youtu.be/LN_h__Dmv7M?si=t07c6fu7ggq4LehU",
+          "youtube_video_id": "LN_h__Dmv7M"
+        },
+        "cmfb6ofk50001i9040ofvyx9c": {
+          "created_at": 1757339691541,
+          "created_date": "2025-09-08T15:54:47.755825",
+          "error": {
+            "code": "JOB_FAILED",
+            "message": "Unknown error",
+            "timestamp": "2025-09-08T20:40:10.603306"
+          },
+          "job_id": "cmfb6ofk50001i9040ofvyx9c",
+          "job_name": "Videoclip_8_9_2025",
+          "preset": "VIRAL",
+          "service": "swiftia_ai",
+          "shorts_count": 0,
+          "status": "FAILED",
+          "updated_at": 1757356814398,
+          "updated_date": "2025-09-08T20:40:10.603768",
+          "youtube_url": "https://youtu.be/JZu0zuElqd4?si=tW53xhN5t8lEXnwk",
+          "youtube_video_id": "JZu0zuElqd4"
+        },
+        "cmfcdyuaj0005jl042c3r092j": {
+          "created_at": 1757412400526,
+          "created_date": "2025-09-09T12:06:36.672293",
+          "job_id": "cmfcdyuaj0005jl042c3r092j",
+          "job_name": "Videoclip_9_9_2025",
+          "preset": "VIRAL",
+          "service": "swiftia_ai",
+          "shorts": [
+            {
+              "description": "",
+              "duration": 73,
+              "end_id": 25,
+              "end_time": 73.534996,
+              "id": 0,
+              "preview_url": "https://remotionlambda-useast1-5c5vrxj4r3.s3.amazonaws.com/media/cmfcdyub40007jl04pwjg2wcg-GGFHLG53rKw-0-.mp4",
+              "reason": "This short explores the importance of being fully committed to one's craft, with a compelling narrative that highlights the need for obsession to achieve greatness.",
+              "start_id": 0,
+              "start_time": 0.16,
+              "title": "The Power of Obsession",
+              "transcript": "Whatever you do, you've got to be a little bit gone to it. You're not all there, you've got to be almost insane to your craft. Mhmm. Not a lot of people can understand that. That's why I don't know about nothing else. I do not pay attention to nothing else. There was games of football on yesterday. There was rugby, there was this, there was that. And like normal society is like, let's talk about this, let's let's engage in this, and I just don't I can't do it. I just don't People are talking to me and in my head I'm I'm counting something. I'm counting up a number or I'm or I'm knee deep in a sequence on the mat or in on the feet. That's my life. Sequences and numbers. Nothing else. I cannot pay attention to nothing else. Do you love this game? I mean, love it with your whole heart. Because if you don't, let's not even bother. Let's not open that door. They're just gonna slam it right in our face. I love this game, I live this game. There's a thousand other guys waiting in the wings who are obsessed with this game. Obsession is gonna be talent every time. You got all the talent in the world, but are you obsessed?",
+              "updated_at": 1757412701410,
+              "updated_date": "2025-09-09T12:11:37.559855"
+            },
+            {
+              "description": "",
+              "duration": 25,
+              "end_id": 66,
+              "end_time": 195.39,
+              "id": 1,
+              "preview_url": "https://remotionlambda-useast1-5c5vrxj4r3.s3.amazonaws.com/media/cmfcdyub40007jl04pwjg2wcg-GGFHLG53rKw-1-.mp4",
+              "reason": "This short delivers a powerful message about facing one's fears and pushing past self-doubt, with a clear and concise narrative that resonates with audiences.",
+              "start_id": 59,
+              "start_time": 170.03,
+              "title": "Overcoming Fear and Self-Doubt",
+              "transcript": "The fear is never reaching your potential. That's it. That always falling short, always quitting before you're done, always procrastinating, always not doing the right thing. And then one day you're an old man. Yep. And you look back, oh, God, I could have been great. But where do you go to? You wake up on a morning, it's cold, it's wet, it's dark, you've got no cartilage in your knee, you've got shitty shorts, whatever it is that's the issue today.",
+              "updated_at": 1757412701458,
+              "updated_date": "2025-09-09T12:11:37.617067"
+            },
+            {
+              "description": "",
+              "duration": 27,
+              "end_id": 98,
+              "end_time": 250.35,
+              "id": 2,
+              "preview_url": "https://remotionlambda-useast1-5c5vrxj4r3.s3.amazonaws.com/media/cmfcdyub40007jl04pwjg2wcg-GGFHLG53rKw-2-.mp4",
+              "reason": "This short offers a fascinating look at the psychological benefits of creating an alter ego, with a engaging narrative that explores the mindset of a high-performing individual.",
+              "start_id": 90,
+              "start_time": 223.16998,
+              "title": "Embracing Your Alter Ego",
+              "transcript": "How did you get your mindset into this alter ego to be comfortable being black mamba? Like, how how did that happen? It's a good separation for me, you you know, emotionally to be able to put myself in a place where at practice or when I'm training or during games, I switch my mind to something else. I switch my mode into something else. It was like an actor getting ready for a film. You gotta put yourself in that cage. When you're in that cage, you are that character.",
+              "updated_at": 1757412701503,
+              "updated_date": "2025-09-09T12:11:37.661370"
+            }
+          ],
+          "shorts_count": 3,
+          "status": "COMPLETED",
+          "updated_at": 1757412701551,
+          "updated_date": "2025-09-09T12:11:37.468087",
+          "youtube_url": "https://youtu.be/GGFHLG53rKw?si=SsaRRvhicXxHfmxa",
+          "youtube_video_id": "GGFHLG53rKw"
+        }
+      }
+    },
+    "cTCLzyJhwneL8YEziif322W6m7U2": {
+      "created_at": 1757435048788,
+      "credits": 500,
+      "email": "hdhehd@gmail.com",
+      "organization": {
+        "code": "Q5GS6LBU",
+        "id": "-OZk9cqg2Hm4BtbXEYO_",
+        "name": "Jajox",
+        "role": "admin"
+      },
+      "profile": {
+        "onboardingCompleted": false
+      },
+      "referral_code": "CLIPCTCLZY048788",
+      "referral_count": 0,
+      "uid": "cTCLzyJhwneL8YEziif322W6m7U2",
+      "video_quota": {
+        "available_minutes": 15,
+        "created_at": 1757435048788,
+        "last_updated": 1757435048788,
+        "used_minutes": 0
+      }
+    },
+    "users": {
+      "7wgHLBOs9zbFoqlRTSzveqEgTT82": {
+        "profile": {
+          "completed_processes": {
+            "-OZhxPSXK8z9M4K31pCW": {
+              "completion_date": "2025-09-09T12:11:37.952443",
+              "completion_timestamp": 1757412701797,
+              "job_id": "cmfcdyuaj0005jl042c3r092j",
+              "job_name": "Videoclip_9_9_2025",
+              "preset_used": "VIRAL",
+              "process_type": "video_analysis",
+              "shorts_count": 3,
+              "status": "completed",
+              "youtube_url": "https://youtu.be/GGFHLG53rKw?si=SsaRRvhicXxHfmxa"
+            }
+          },
+          "process_stats": {
+            "last_analysis_completion": 1757412701949,
+            "total_completed_analyses": 1
+          }
+        }
+      }
+    },
+    "yAI8OkgrTDVzKKz7IaIdB0F6snG2": {
+      "created_at": 1757450362408,
+      "organization": {
+        "code": "Q5GS6LBU",
+        "id": "-OZk9cqg2Hm4BtbXEYO_",
+        "name": "Jajox",
+        "role": "member"
+      },
+      "profile": {
+        "email": "qwerty@gmail.com",
+        "onboardingCompleted": false,
+        "profileImageUrl": "assets/profile4.png",
+        "referral_code": "CLIPYAI8OK362408",
+        "referral_count": 0
+      },
+      "uid": "yAI8OkgrTDVzKKz7IaIdB0F6snG2",
+      "video_quota": {
+        "available_minutes": 15,
+        "created_at": 1757450362408,
+        "last_updated": 1757450362408,
+        "used_minutes": 0
+      }
+    }
+  }
+}
